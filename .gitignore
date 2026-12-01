@@ -1,0 +1,7 @@
+.venv/
+checkpoints/
+data/
+experiment_results/
+depth_vis/
+__pycache__/
+*.pyc
