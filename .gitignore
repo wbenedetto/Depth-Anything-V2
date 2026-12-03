@@ -5,3 +5,4 @@ experiment_results/
 depth_vis/
 __pycache__/
 *.pyc
+crop_previews.py
